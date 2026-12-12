@@ -1,1087 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1a324c">
-  <meta name="msapplication-navbutton-color" content="#1a324c">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="description"
-    content="Isha Dhumal - Aspriring Data Analyst">
-  <link rel="stylesheet" href="static/css/main.css" />
-  <link rel="stylesheet" href="static/css/index.css" />
-  <link rel="apple-touch-icon" sizes="180x180" href="" />
-  <link rel="icon" type="image/png" sizes="32x32" href="" />
-  <link rel="icon" type="image/png" sizes="16x16" href="" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isha Dhumal</title>
+  <meta name="description" content="Isha Dhumal, a data analyst in New York who likes turning messy questions into numbers people trust.">
+  <meta property="og:title" content="Isha Dhumal">
+  <meta property="og:description" content="A data analyst in New York who likes turning messy questions into numbers people trust.">
+  <meta property="og:image" content="https://ishadhumal.github.io/portfolio/assets/isha.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232f5d50'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23f6f3ee'>ID</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
 
-  <!-- Google fonts -->
-  <style>
-    /* cyrillic-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 300;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2JL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-    }
-
-    /* cyrillic */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 300;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa0ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-    }
-
-    /* greek-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 300;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+1F00-1FFF;
-    }
-
-    /* greek */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 300;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0370-03FF;
-    }
-
-    /* vietnamese */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 300;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
-    }
-
-    /* latin-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 300;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa25L7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    /* latin */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 300;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7W0Q5nw.woff2) format('woff2');
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-    }
-
-    /* cyrillic-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 400;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2JL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-    }
-
-    /* cyrillic */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 400;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa0ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-    }
-
-    /* greek-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 400;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+1F00-1FFF;
-    }
-
-    /* greek */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 400;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0370-03FF;
-    }
-
-    /* vietnamese */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 400;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
-    }
-
-    /* latin-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 400;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa25L7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    /* latin */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 400;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7W0Q5nw.woff2) format('woff2');
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-    }
-
-    /* cyrillic-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 500;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2JL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-    }
-
-    /* cyrillic */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 500;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa0ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-    }
-
-    /* greek-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 500;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+1F00-1FFF;
-    }
-
-    /* greek */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 500;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0370-03FF;
-    }
-
-    /* vietnamese */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 500;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
-    }
-
-    /* latin-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 500;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa25L7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    /* latin */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 500;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7W0Q5nw.woff2) format('woff2');
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-    }
-
-    /* cyrillic-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 600;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2JL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-    }
-
-    /* cyrillic */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 600;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa0ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-    }
-
-    /* greek-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 600;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+1F00-1FFF;
-    }
-
-    /* greek */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 600;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0370-03FF;
-    }
-
-    /* vietnamese */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 600;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
-    }
-
-    /* latin-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 600;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa25L7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    /* latin */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 600;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7W0Q5nw.woff2) format('woff2');
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-    }
-
-    /* cyrillic-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 700;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2JL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-    }
-
-    /* cyrillic */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 700;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa0ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-    }
-
-    /* greek-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 700;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+1F00-1FFF;
-    }
-
-    /* greek */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 700;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0370-03FF;
-    }
-
-    /* vietnamese */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 700;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
-    }
-
-    /* latin-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 700;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa25L7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    /* latin */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 700;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7W0Q5nw.woff2) format('woff2');
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-    }
-
-    /* cyrillic-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 800;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2JL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-    }
-
-    /* cyrillic */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 800;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa0ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-    }
-
-    /* greek-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 800;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+1F00-1FFF;
-    }
-
-    /* greek */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 800;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0370-03FF;
-    }
-
-    /* vietnamese */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 800;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
-    }
-
-    /* latin-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 800;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa25L7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    /* latin */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 800;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7W0Q5nw.woff2) format('woff2');
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-    }
-
-    /* cyrillic-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 900;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2JL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-    }
-
-    /* cyrillic */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 900;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa0ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-    }
-
-    /* greek-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 900;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2ZL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+1F00-1FFF;
-    }
-
-    /* greek */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 900;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0370-03FF;
-    }
-
-    /* vietnamese */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 900;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa2pL7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
-    }
-
-    /* latin-ext */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 900;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa25L7W0Q5n-wU.woff2) format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    /* latin */
-    @font-face {
-      font-family: 'Inter';
-      font-style: normal;
-      font-weight: 900;
-      font-display: swap;
-      src: url(https://fonts.gstatic.com/s/inter/v3/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7W0Q5nw.woff2) format('woff2');
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-    }
-  </style>
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y3FM96129M"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
+    function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-Y3FM96129M');
   </script>
-
-  <title>Isha Dhumal</title>
 </head>
-
 <body>
-  <header>
-    <div class="fixed-header animate-background">
-      <div class="container header-container">
-        <div class="logo-container">
-          <span class="logo animate-logo">Isha Hanumant Dhumal</span>
-        </div>
-        <div class="header-text">
-          <h1>
-            <p class="animate-text-1">Computer Science Engineer</p>
-            <p class="animate-text-2">& Data Scientist</p>
-          </h1>
-        </div>
-        <h2 class="animate-subtitle">
-          I specialize in Data Analytics and Machine Learning & Crafting AI Solutions for Impact and Growth. 
-        </h2>
-        <div class="scroll-button animate-scroll" tabindex="0">
-          <div class="arrow">↓</div> scroll
-        </div>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Isha Dhumal</a>
+      <nav aria-label="Primary">
+        <a href="#now">Now</a>
+        <a href="#stories">Stories</a>
+        <a href="#path">My path</a>
+        <a href="#contact">Say hi</a>
+        <a class="btn btn-small" href="assets/Isha_Dhumal_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
     </div>
   </header>
-  <nav>
-    <div class="container">
-      <a href="/" class="nav-logo" title="Back to Homepage">
-        Isha Dhumal
-      </a>
-      <div class="nav-links">
-        <a href="about" class="link">about</a>
-        <a href="projects" class="link">projects</a>
-        <!-- <a href="talks" class="link">talks</a> -->
-        <a href="articles" class="link">Contact</a>
-        <div class="social-media">
-          <a href="ttps://github.com/IshaDhumal" title="Github">
-            <i class="demo-icon icon-github-circled"></i>
-          </a>
-          <!-- <a href="https://www.twitter.com/jemimaabu" title="Twitter">
-            <i class="demo-icon icon-twitter"></i>
-          </a> -->
-          <!-- <a href="https://jemimaabu.medium.com" title="Medium">
-            <i class="demo-icon icon-medium"></i>
-          </a> -->
-          <!-- <a href="https://codepen.io/jemimaabu" title="Codepen">
-            <i class="demo-icon icon-codeopen"></i>
-          </a> -->
-          <a href="https://www.linkedin.com/in/isha-dhumal/" title="LinkedIn">
-            <i class="demo-icon icon-linkedin"></i>
-          </a>
-        </div>
-      </div>
-      <div class="nav-controls">
-        <button id="menu-display" title="Show Menu" class="hamburger"></button>
-        <button id="theme-display" title="Select a color scheme" class="control">
-          <i class="demo-icon icon-cog"></i>
-        </button>
-      </div>
-      <div class="theme-container">
-        <button class="light theme-select" id="light-select" onclick="setTheme('light')" aria-label="Set light theme">
-          <div class="theme-label">
-            Light
-          </div>
-          <div class="theme">
-            <div class="color background"></div>
-            <div class="color shade-100"></div>
-            <div class="color shade-300"></div>
-            <div class="color shade-500"></div>
-            <div class="color text"></div>
-          </div>
-        </button>
-        <button class="dark theme-select" id="dark-select" onclick="setTheme('dark')"
-          onkeydown="(e) => setThemeKey(e, 'dark')" aria-label="Set dark theme">
-          <div class="theme-label">
-            Dark
-          </div>
-          <div class="theme">
-            <div class="color background"></div>
-            <div class="color shade-100"></div>
-            <div class="color shade-300"></div>
-            <div class="color shade-500"></div>
-            <div class="color text"></div>
-          </div>
-        </button>
-        <button class="brown theme-select" id="brown-select" onclick="setTheme('brown')" aria-label="Set brown theme">
-          <div class="theme-label">
-            Brown
-          </div>
-          <div class="theme">
-            <div class="color background"></div>
-            <div class="color shade-100"></div>
-            <div class="color shade-300"></div>
-            <div class="color shade-500"></div>
-            <div class="color text"></div>
-          </div>
-        </button>
-        <button class="green theme-select" id="green-select" onclick="setTheme('green')" aria-label="Set green theme">
-          <div class="theme-label">
-            Green
-          </div>
-          <div class="theme">
-            <div class="color background"></div>
-            <div class="color shade-100"></div>
-            <div class="color shade-300"></div>
-            <div class="color shade-500"></div>
-            <div class="color text"></div>
-          </div>
-        </button>
-        <button class="pink theme-select" id="pink-select" onclick="setTheme('pink')" aria-label="Set pink theme">
-          <div class="theme-label">
-            Pink
-          </div>
-          <div class="theme">
-            <div class="color background"></div>
-            <div class="color shade-100"></div>
-            <div class="color shade-300"></div>
-            <div class="color shade-500"></div>
-            <div class="color text"></div>
-          </div>
-        </button>
-        <button class="neon theme-select" id="neon-select" onclick="setTheme('neon')" aria-label="Set pink theme">
-          <div class="theme-label">
-            Neon
-          </div>
-          <div class="theme">
-            <div class="color background"></div>
-            <div class="color shade-100"></div>
-            <div class="color shade-300"></div>
-            <div class="color shade-500"></div>
-            <div class="color text"></div>
-          </div>
-        </button>
-      </div>
-    </div>
-  </nav>
-  <main>
-    <section id="about">
-      <div class="container inner-container">
-        <div class="intro scroll-in">
-          <h2 class="section-title">Hi I'm Isha! <span class="title-icon"></span></h2>
-          <div class="section-subtitle">
-            <p style="text-align: justify;"> Based in <b>Manhattan, New York,</b> I'm a recent graduate of <b>Columbia University</b>, where I completed my Master of Science in Applied Analytics.
-               I also have a foundation in Computer Science Engineering from the Maharashtra Institute of Technology, combining strong technical skills with analytical thinking to solve real-world challenges.
-              </p>
-            <!-- <p style="text-align: justify;">
-              I specialize in leveraging advanced analytics and machine learning techniques to derive insights from complex data.
-            </p> -->
-            <p style="text-align: justify;">
-              Over the past few years, I've explored everything from machine learning and data visualization
-               to building dashboards and working with cross-functional teams. I've interned at research centers, startups and investment banking firms,
-                worked on projects that blend tech with real-world impact, and genuinely enjoy turning messy data into meaningful insights. 
-            </p>
-            <p>
-              Outside of work, you'll probably find me digging into new AI tools, or exploring the city one coffee shop at a time.
 
-            </p>
-          </div>
-          <div class="section-link">
-            <a href="https://docs.google.com/document/d/1qDRRpi9V1q_rWZoWfXzb4G_2CkY3Btk4RAJaU3kgeLk/edit?usp=sharing"
-            class="link-btn">Download My Resume</a>
-          </div>
-        </div>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" id="top">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm Isha <span aria-hidden="true">👋</span></p>
+        <h1>I like the moment a messy question turns into a number people <em>trust</em>.</h1>
+        <p class="lede">
+          I'm a data analyst in New York. Most of my work starts with someone asking
+          “wait, is this number right?” and ends with a pipeline, a shared definition,
+          or a dashboard that means nobody has to ask again.
+        </p>
       </div>
+      <figure class="hero-photo">
+        <img src="assets/isha.jpg" alt="Portrait of Isha Dhumal" width="720" height="720">
+      </figure>
     </section>
-    <div class="wave-border top">
-      <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
-        <path d="M0.00,49.98 C149.99,150.00 349.20,-49.98 500.00,49.98 L500.00,150.00 L0.00,150.00 Z"
-          style="stroke: none; fill: var(--shade-100)"></path>
-        <path class="neon-path" d="M0.00,49.98 C149.99,150.00 349.20,-49.98 500.00,49.98"
-          style="stroke: var(--neon-color);fill: none;"></path>
-      </svg>
-    </div>
-    <section id="projects">
-      <div class="container">
-        <div class="title-container scroll-in">
-          <h2 class="section-title">Featured Projects <span class="title-icon">&#128187;</span></h2>
-        </div>
-        <div class="project-container">
-          <div class="project scroll-in">
-            <div class="project-image">
-              <img src="./static/images/projects/Mna_Project.png" width="720" height="340" alt="Predicting M&A Likelihood for Investment Banking">
-            </div>
-            <div class="project-content-container">
-              <div class="project-content">
-                <h3 class="project-title">
-                  
-                  <a href="projects" target="_blank" rel="noopener"> 
-                     </a>
-                </h3>
-                <p class="project-description">
-                  As part of a capstone with MarshBerry - an investment banking firm, I collaborated with the Analytics team to improve their deal sourcing process by predicting the likelihood of company mergers and acquisitions (M&A) using employee benefit data.
-                </p>
-                
-                <ul class="project-highlights">
-                  <li><b>Problem:</b> Manual review of 50,000+ company records over 11 years made identifying viable acquisition targets time-consuming and inefficient.</li>
-                  <li><b>Approach:</b> Built a binary classification model using BERT for text embeddings and SVM for prediction, addressing class imbalance with SMOTE and undersampling.</li>
-                  <li><b>Data:</b> Used structured and unstructured financial data including employee benefit disclosures and macroeconomic indicators.</li>
-                  <li><b>Outcome:</b> Achieved a 72% F1 score, improved minority class prediction by 49%, and reduced SQL query times by 43%. Also built Tableau dashboards to uncover trends explaining 35% of historical M&A activity.</li>
-                </ul>
-                </div>
-                <ul class="project-tags" title="Technologies used">
-                  <li class="tag">Python</li>
-                  <li class="tag">Tableau</li>
-                  <li class="tag">SQL</li>
-                  <li class="tag">Python</li>
-                </ul>
-                <div class="project-links">
-                  <a href="projects" target="_blank" rel="noopener" class="link-btn">Read More</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="project scroll-in">
-            <div class="project-image">
-              <img src="./static/images/projects/entity_linking.png" width="720" height="340"
-                alt="Entity Linking of Unstructured Addresses">
-            </div>
-            <div class="project-content-container">
-              <div class="project-content">
-                <h3 class="project-title"></h3>
-                <p class="project-description">
-                  Built a scalable NLP system to parse and normalize over 20,000 unstructured Indian addresses, reducing storage costs and improving consistency in address-linked databases.
-                </p>
-                <ul class="project-highlights">
-                  <li><b>Problem:</b> Redundant and inconsistent address formats led to excessive database storage use and poor indexing performance.</li>
-                  <li><b>Approach:</b> Trained a Bi-LSTM model to identify and tag key entities (e.g., locality, district, state), and normalized them into a consistent schema using Flask APIs for deployment.</li>
-                  <li><b>Data:</b> Scraped address data from public sources and OpenStreetMap, accounting for linguistic and structural diversity across Indian regions.</li>
-                  <li><b>Outcome:</b> Reduced address record storage size by 38% and improved query performance by 45%, while achieving a 92% entity extraction accuracy rate.</li>
-                </ul>
-                <ul class="project-tags">
-                  <li class="tag">Python</li>
-                  <li class="tag">Natural Language Processing</li>
-                </ul>
-                <div class="project-links">
-                  <a href="projects" target="_blank" rel="noopener" class="link-btn">Read More</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="project scroll-in">
-            <div class="project-image">
-              <img src="./static/images/projects/ev.png" width="720" height="340"
-                alt="EV Charging Infrastructure & Sales Analysis">
-            </div>
-            <div class="project-content-container">
-              <div class="project-content">
-                <h3 class="project-title">
-                  <a href="projects" target="_blank" rel="noopener">
-                  </a>
-                </h3>
-                <p class="project-description">
-                  Conducted an end-to-end analysis of the U.S. electric vehicle (EV) ecosystem by combining geospatial charging station data and customer sentiment from survey responses to identify adoption barriers and infrastructure gaps.
-                </p>
-              
-                <ul class="project-highlights">
-                  <li><b>Problem:</b> Lack of accessible charging infrastructure was cited as a primary barrier to EV adoption, yet existing data was fragmented and unstructured.</li>
-                  <li><b>Approach:</b> Scraped data for 60,000+ charging stations, visualized them using interactive maps in Tableau, and performed sentiment analysis on user survey responses using spaCy NLP pipeline.</li>
-                  <li><b>Data:</b> Combined structured geolocation datasets with unstructured textual survey responses to draw holistic insights.</li>
-                  <li><b>Outcome:</b> Identified "infrastructure inaccessibility" as a recurring concern, influencing a dashboard that explained 70% of regional sales variance and informed deployment strategy suggestions.</li>
-                </ul>
-                <ul class="project-tags">
-                  <li class="tag">Microsoft PowerBI</li>
-                  <li class="tag">Python</li>
-                </ul>
-                <div class="project-links">
-                  <a href="projects" target="_blank" rel="noopener"
-                    class="link-btn">Read More</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="section-link scroll-in">
-          <a href="projects" class="link-btn">View All Projects</a>
-        </div>
-      </div>
-    </section>
-    <div class="wave-border bottom">
-      <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
-        <path d="M0.00,49.98 C149.99,150.00 271.49,-49.98 500.00,49.98 L500.00,0.00 L0.00,0.00 Z"
-          style="stroke: none; fill: var(--shade-100);"></path>
-        <path class="neon-path" d="M0.00,49.98 C149.99,150.00 271.49,-49.98 500.00,49.98"
-          style="stroke: var(--neon-color); fill: none;"></path>
-      </svg>
-    </div>
-    <section id="articles">
-      <div class="container">
-        <div class="title-container scroll-in">
-          <h2 class="section-title">Work Experience <span class="title-icon">&#128466;</span></h2>
-          <p class="section-subtitle">
-            I am just starting out in my career and these are some of the internships I have worked on:
+
+    <!-- Now -->
+    <section class="section wrap" id="now">
+      <p class="label">What I'm doing now</p>
+      <div class="now">
+        <p class="big">
+          I'm the second analyst on a brand-new data team at <b>Tavily</b>, an AI search company that's part of Nebius.
+          Being early means a lot of my job is building things that didn't exist yet.
+        </p>
+        <div class="now-cols">
+          <p>
+            When I joined, Marketing, Sales and Product each had their own version of what a “qualified lead” was,
+            and no one could say which campaigns actually led to revenue. So I've spent this year
+            laying foundations: agreeing on definitions with four teams, building the company's first
+            attribution model, and cleaning up the CRM so Sales trusts what they see.
+          </p>
+          <p>
+            A lot of the job is sitting between teams: turning a sales question into a query,
+            and a model's output back into something a marketer can act on. Right now I'm also helping move our reporting from HubSpot to Salesforce without anyone losing their numbers.
           </p>
         </div>
-        <div class="articles-container">
-          <div class="article scroll-in">
-            <div class="article-image">
-              <a href=""
-                target="_blank" rel="noopener">
-                <img src="./static/images/articles/cdac.png"
-                  alt="How To Learn JavaScript">
-              </a>
-            </div>
-            <div class="article-content">
-              <div class="article-site">
-                <a href=""
-                  target="_blank" rel="noopener">Centre for Development of Advanced Computing</a>
-              </div>
-              <h3 class="article-title">
-                <a href=""
-                  target="_blank" rel="noopener">
-                  CNN Research Intern
-                </a>
-              </h3>
-              <div class="article-description">
-                <p style="text-align: justify;">
-                 During this internship, I worked with ResNet50 and ResNet 101 models, and trained using the ImageNet Dataset
-                 on ParamSiddhi-AI supercomputer. 
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="article scroll-in">
-            <div class="article-image">
-              <a href=""
-                target="_blank" rel="noopener">
-                <img src="./static/images/articles/gom.avif"
-                  alt="A Beginner's Guide To Creating A Portfolio Website">
-              </a>
-            </div>
-            <div class="article-content">
-              <div class="article-site">
-                <a href=""
-                  target="_blank" rel="noopener">Government of Maharashtra</a>
-              </div>
-              <h3 class="article-title">
-                <a href=""
-                  target="_blank" rel="noopener">
-                  Software Development Engineer - Intern
-                </a>
-              </h3>
-              <div class="article-description">
-                <p style="text-align: justify;">
-                  In order to replace a physical register and calculate employee efficiency, a native
-                  Windows Application was developed. The application was developed using Java and the 
-                  database was created and maintained using MySQL.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="article scroll-in">
-            <div class="article-image">
-              <a href=""
-                target="_blank" rel="noopener">
-                <img src="./static/images/articles/jlgs.png"
-                  alt="Handling Scroll Based Animation With Vanilla JavaScript">
-              </a>
-            </div>
-            <div class="article-content">
-              <div class="article-site">
-                <a href=""
-                  target="_blank" rel="noopener">JLGS Technologies</a>
-              </div>
-              <h3 class="article-title">
-                <a href=""
-                  target="_blank" rel="noopener">
-                  Web Developer
-                </a>
-              </h3>
-              <div class="article-description">
-                <p style="text-align: justify;">
-                  This was my first internship during my undergrduate studies, I helped develop websites using 
-                  WordPress, HTML and CSS based on client needs.
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="section-link scroll-in">
-          <a href="articles" class="link-btn">Read More</a>
-        </div>
       </div>
     </section>
-    <div class="wave-border top">
-      <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
-        <path d="M0.00,49.98 C149.99,150.00 349.20,-49.98 500.00,49.98 L500.00,150.00 L0.00,150.00 Z"
-          style="stroke: none; fill: var(--shade-100)"></path>
-        <path class="neon-path" d="M0.00,49.98 C149.99,150.00 349.20,-49.98 500.00,49.98"
-          style="stroke: var(--neon-color);fill: none;"></path>
-      </svg>
-    </div>
-    <section id="talks">
-      <div class="container">
-        <div class="title-container scroll-in">
-          <h2 class="section-title">Other Experience and Leadership Roles<span class="title-icon">&#127908;</span></h2>
-          <p class="section-subtitle">
-            Other than my academics and internships, I have had the opportunity to work at the following places:
+
+    <!-- Stories -->
+    <section class="section wrap" id="stories">
+      <p class="label">A few stories</p>
+      <h2 class="section-title">Things I've built, and why</h2>
+
+      <div class="stories">
+        <article class="story">
+          <p class="story-tag">Tavily · 2026</p>
+          <h3>Telling Sales who to call this week</h3>
+          <p>
+            Our best leads were hiding in plain sight: people engaging with us on social while also
+            trying the product. Nobody was connecting the two. I built a small Airflow pipeline that
+            spots about 30 of these people every week and drops them into Sales' Slack.
           </p>
+          <p class="outcome"><span>What changed</span> Meetings booked went up 32%.</p>
+        </article>
+
+        <article class="story">
+          <p class="story-tag">Fendi · 2025</p>
+          <h3>Giving a planner their afternoon back</h3>
+          <p>
+            Every month, someone spent about five hours building allocation files by hand for 40-plus stores.
+            I turned the process into a Python pipeline.
+          </p>
+          <p class="outcome"><span>What changed</span> Five hours became 25 minutes, and the files came out the same way every time.</p>
+        </article>
+
+        <article class="story">
+          <p class="story-tag">Personal project · Pune</p>
+          <h3>Rethinking garbage trucks in my home city</h3>
+          <p>
+            Living in Pune, I could see the city's waste collection wasn't working well. I got data from the
+            municipal corporation and designed collection routes that cut the distance trucks had to drive,
+            and with it their emissions.
+          </p>
+          <p class="outcome"><span>Why it matters to me</span> It was the first time data felt like something I could use to fix a problem I actually lived with.</p>
+          <a class="story-link" href="https://github.com/IshaDhumal/Efficient-Waste-Management" target="_blank" rel="noopener">See the code →</a>
+        </article>
+
+        <article class="story">
+          <p class="story-tag">Personal project · India</p>
+          <h3>Teaching a model to read Indian addresses</h3>
+          <p>
+            Indian addresses don't follow one format: landmarks, localities and districts show up in any order.
+            I trained a Bi-LSTM model to pick out the pieces and rebuild them in a consistent shape, so duplicates finally look like duplicates.
+          </p>
+          <p class="outcome"><span>What changed</span> It pulled out the right parts 92% of the time across 20,000+ addresses.</p>
+          <a class="story-link" href="https://github.com/IshaDhumal/Indian-Address-Parsing-Normalization-Using-Bi-LSTM-Network" target="_blank" rel="noopener">See the code →</a>
+        </article>
+
+        <article class="story">
+          <p class="story-tag">Columbia · 2024</p>
+          <h3>Why don't more people buy EVs?</h3>
+          <p>
+            I mapped 60,000+ U.S. charging stations and read through what buyers were saying in surveys.
+            The answer was less about the cars and more about the plugs: “there's nowhere to charge” kept coming up.
+          </p>
+          <p class="outcome"><span>What I took away</span> The most useful insight often comes from putting two datasets side by side.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Path -->
+    <section class="section wrap" id="path">
+      <p class="label">How I got here</p>
+      <h2 class="section-title">From Pune to New York</h2>
+      <ol class="path">
+        <li>
+          <span class="year">2023</span>
+          <div>
+            <h3>Computer science in Pune</h3>
+            <p>I studied CS at MIT Pune, where database and data-mining classes made me look at the data around me differently. I also led the Society of Women Engineers chapter and the Student Council.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2023–24</span>
+          <div>
+            <h3>Moving to New York for Columbia</h3>
+            <p>I did an MS in Applied Analytics and learned that a chart nobody understands is a chart nobody uses. My capstone predicted M&amp;A deals for an investment bank.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <div>
+            <h3>Luxury retail at Fendi</h3>
+            <p>Forecasting, production delays and moving inventory to the stores that needed it. It taught me how much a small automation can mean to the people doing the work.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <div>
+            <h3>Building a data team at Tavily</h3>
+            <p>Where I am now, working with Snowflake, dbt, Airflow and Omni.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="resume-note">Want the formal version with all the details? <a href="assets/Isha_Dhumal_Resume.pdf" target="_blank" rel="noopener">Here's my resume</a>.</p>
+    </section>
+
+    <!-- Off the clock -->
+    <section class="section wrap" id="off">
+      <p class="label">Off the clock</p>
+      <div class="off">
+        <div class="off-item">
+          <span class="off-icon" aria-hidden="true">☕</span>
+          <p>Working my way through New York one coffee shop at a time.</p>
         </div>
-        <div class="talks-container">
-          <div class="card scroll-in">
-            <div class="card-image">
-              <a href=""
-                title="" target="_blank" rel="noopener">
-                <img src="./static/images/talks/swe.jpeg" alt="A"
-                  width="480" height="360">
-              </a>
-            </div>
-            <div class="card-content">
-              <h3 class="card-title">
-                Society of Women Engineers - MIT WPU Affiliate
-              </h3>
-              <div class="card-description">
-                <p>
-                  President
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="card scroll-in">
-            <div class="card-image">
-              <a href=""
-                title="" target="_blank"
-                rel="noopener">
-                <img src="./static/images/talks/mit.jpeg"
-                  alt="" width="480"
-                  height="360">
-              </a>
-            </div>
-            <div class="card-content">
-              <h3 class="card-title">
-                MIT - WPU
-              </h3>
-              <div class="card-description">
-                <p>
-                  President - Student Council
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="card scroll-in">
-            <div class="card-image">
-              <a href=""
-                title=""
-                target="_blank" rel="noopener">
-                <img src="./static/images/talks/columbia.jpeg"
-                  alt="" width="480"
-                  height="360">
-              </a>
-            </div>
-            <div class="card-content">
-              <h3 class="card-title">
-                Exam Proctor 
-              </h3>
-              <div class="card-description">
-                <p>
-                  Disability Services, Columbia University
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="card scroll-in">
-            <div class="card-image">
-              <a href=""
-                title=""
-                target="_blank" rel="noopener">
-                <img src="./static/images/talks/deo.png"
-                  alt=""
-                  width="480" height="360">
-              </a>
-            </div>
-            <div class="card-content">
-              <h3 class="card-title">
-                Exam Co-Ordinater
-              </h3>
-              <div class="card-description">
-                <p>
-                  Deo's Classes
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="card scroll-in">
-            <div class="card-image">
-              <a href=""
-                title="" target="_blank"
-                rel="noopener">
-                <img src="./static/images/talks/hack.png"
-                  alt="" width="480" height="360">
-              </a>
-            </div>
-            <div class="card-content">
-              <h3 class="card-title">
-                HackMIT Ideathon
-              </h3>
-              <div class="card-description">
-                <p>
-                  Winner
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="card scroll-in">
-            <div class="card-image">
-              <a href=""
-                title="" target="_blank"
-                rel="noopener">
-                <img src="./static/images/talks/jazz.jpeg"
-                  alt="" width="480"
-                  height="360">
-              </a>
-            </div>
-            <div class="card-content">
-              <h3 class="card-title">
-                JazzHands
-              </h3>
-              <div class="card-description">
-                <p>
-                  English Teacher
-                </p>
-              </div>
-            </div>
-          </div>
+        <div class="off-item">
+          <span class="off-icon" aria-hidden="true">🤖</span>
+          <p>Trying every new AI tool the week it comes out, then figuring out which ones stick.</p>
         </div>
-        <div class="section-link scroll-in">
-          <a href="index" class="link-btn">Read More</a>
+        <div class="off-item">
+          <span class="off-icon" aria-hidden="true">🌱</span>
+          <p>Caring about sustainability, ever since that garbage-truck project in Pune.</p>
+        </div>
+        <div class="off-item">
+          <span class="off-icon" aria-hidden="true">👩‍💻</span>
+          <p>Cheering on women in tech, from leading SWE at university to now.</p>
         </div>
       </div>
     </section>
-    <div class="wave-border bottom">
-      <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
-        <path d="M0.00,49.98 C149.99,150.00 271.49,-49.98 500.00,49.98 L500.00,0.00 L0.00,0.00 Z"
-          style="stroke: none; fill: var(--shade-100);"></path>
-        <path class="neon-path" d="M0.00,49.98 C149.99,150.00 271.49,-49.98 500.00,49.98"
-          style="stroke: var(--neon-color); fill: none;"></path>
-      </svg>
-    </div>
+
+    <!-- Contact -->
+    <section class="section wrap contact" id="contact">
+      <h2>Let's grab a coffee.</h2>
+      <p>Virtual or in New York. I'm always up for talking about data, a problem you're stuck on, or an interesting role.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:ishadhumalh@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/isha-dhumal/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/IshaDhumal" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="assets/Isha_Dhumal_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </section>
   </main>
-  <footer class="index-footer">
-    
-    <div class="container">
-      <div class="social-media">
-        <a href="https://github.com/IshaDhumal" title="Github">
-          <i class="demo-icon icon-github-circled"></i>
-        </a>
-        <!-- <a href="https://www.twitter.com/jemimaabu" title="Twitter">
-          <i class="demo-icon icon-twitter"></i>
-        </a> -->
-        <!-- <a href="https://jemimaabu.medium.com" title="Medium">
-          <i class="demo-icon icon-medium"></i>
-        </a> -->
-        <!-- <a href="https://codepen.io/jemimaabu" title="Codepen">
-          <i class="demo-icon icon-codeopen"></i>
-        </a> -->
-        <a href="https://www.linkedin.com/in/isha-dhumal/" title="LinkedIn">
-          <i class="demo-icon icon-linkedin"></i>
-        </a>
-      </div>
-      </div>
-    </div>
+
+  <footer class="wrap footer">
+    <p>Made with care in New York · © <span id="y">2026</span> Isha Dhumal</p>
+    <a href="#top">Back to top ↑</a>
   </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
-
-<script src="./static/js/index.js"></script>
-<script src="./static/js/landing-page.js"></script>
-
 </html>
